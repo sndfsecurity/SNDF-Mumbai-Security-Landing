@@ -1,0 +1,2001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        NDF Mumbai Security | Professional Security Services
+    </title>
+
+    <meta
+        name="description"
+        content="Professional security services in Mumbai for residential, corporate, commercial and industrial properties."
+    >
+
+    <link rel="icon" href="logo.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+
+    <style>
+
+        /* =========================================
+           GLOBAL
+        ========================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Inter", sans-serif;
+            background: #07111f;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .container {
+            width: min(1180px, 92%);
+            margin: auto;
+        }
+
+
+        /* =========================================
+           NAVBAR
+        ========================================= */
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+
+            width: 100%;
+
+            z-index: 9999;
+
+            background: rgba(7, 17, 31, 0.90);
+
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .nav-inner {
+            height: 78px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+
+        /* LOGO */
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            width:70px;
+            height: auto;
+            object-fit: contain;
+        }
+
+
+        /* NAV LINKS */
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+
+            gap: 32px;
+
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #dfe6ef;
+
+            font-size: 13px;
+            font-weight: 600;
+
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #d9a92e;
+        }
+
+
+        /* NAV BUTTON */
+
+        .nav-btn {
+            background: #d9a92e;
+
+            color: #07111f !important;
+
+            padding: 12px 20px;
+
+            border-radius: 3px;
+
+            font-weight: 800 !important;
+
+            transition: 0.3s;
+        }
+
+        .nav-btn:hover {
+            background: #ffffff;
+        }
+
+
+        /* MOBILE MENU BUTTON */
+
+        .menu-btn {
+            display: none;
+
+            border: none;
+            background: transparent;
+
+            color: #ffffff;
+
+            font-size: 25px;
+
+            cursor: pointer;
+        }
+
+
+        /* =========================
+   MOBILE NAVBAR FIX
+========================= */
+
+@media (max-width: 768px) {
+
+    .nav-inner {
+        height: 70px;
+        position: relative;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        height: 70px;
+    }
+
+    .logo img {
+        width: 85px;
+        height: 60px;
+        object-fit: contain;
+        object-position: center;
+    }
+
+    .menu-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 42px;
+        height: 42px;
+
+        font-size: 25px;
+    }
+
+}
+
+        /* =========================================
+           HERO
+        ========================================= */
+
+        .hero {
+            min-height: 100vh;
+
+            display: flex;
+            align-items: center;
+
+            position: relative;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(3, 10, 19, 0.98) 0%,
+                    rgba(3, 10, 19, 0.88) 43%,
+                    rgba(3, 10, 19, 0.45) 100%
+                ),
+                url("images/hero.jpeg")
+                center/cover no-repeat;
+        }
+
+        .hero::after {
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+            bottom: 0;
+
+            width: 100%;
+            height: 140px;
+
+            background:
+                linear-gradient(
+                    transparent,
+                    #07111f
+                );
+        }
+
+        .hero-content {
+            position: relative;
+
+            z-index: 2;
+
+            max-width: 800px;
+
+            padding-top: 90px;
+        }
+
+
+        .hero-small {
+            display: inline-flex;
+            align-items: center;
+
+            gap: 10px;
+
+            color: #d9a92e;
+
+            font-size: 13px;
+            font-weight: 800;
+
+            text-transform: uppercase;
+
+            letter-spacing: 2px;
+
+            margin-bottom: 22px;
+        }
+
+        .hero-small::before {
+            content: "";
+
+            width: 35px;
+            height: 2px;
+
+            background: #d9a92e;
+        }
+
+
+        .hero h1 {
+            font-family: "Barlow Condensed", sans-serif;
+
+            font-size: clamp(58px, 8vw, 100px);
+
+            line-height: 0.9;
+
+            text-transform: uppercase;
+
+            letter-spacing: -1px;
+
+            margin-bottom: 28px;
+        }
+
+        .hero h1 span {
+            color: #d9a92e;
+        }
+
+
+        .hero p {
+            max-width: 680px;
+
+            color: #c5ceda;
+
+            font-size: 17px;
+
+            line-height: 1.8;
+
+            margin-bottom: 35px;
+        }
+
+
+        /* HERO BUTTONS */
+
+        .hero-buttons {
+            display: flex;
+
+            gap: 14px;
+
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            min-height: 52px;
+
+            display: inline-flex;
+
+            align-items: center;
+            justify-content: center;
+
+            gap: 10px;
+
+            padding: 0 27px;
+
+            font-size: 13px;
+            font-weight: 800;
+
+            text-transform: uppercase;
+
+            letter-spacing: 0.5px;
+
+            border-radius: 2px;
+
+            transition: 0.3s;
+        }
+
+        .btn-gold {
+            background: #d9a92e;
+
+            color: #07111f;
+        }
+
+        .btn-gold:hover {
+            background: #ffffff;
+
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            border: 1px solid rgba(255,255,255,0.4);
+
+            color: #ffffff;
+        }
+
+        .btn-outline:hover {
+            background: #ffffff;
+
+            color: #07111f;
+        }
+
+
+        /* =========================================
+           STATS
+        ========================================= */
+
+        .stats {
+            position: relative;
+
+            z-index: 5;
+
+            margin-top: -35px;
+        }
+
+        .stats-grid {
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            background: #0d1b2d;
+
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .stat {
+            padding: 27px 20px;
+
+            text-align: center;
+
+            border-right: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .stat:last-child {
+            border-right: none;
+        }
+
+        .stat strong {
+            display: block;
+
+            font-family: "Barlow Condensed", sans-serif;
+
+            font-size: 34px;
+
+            color: #d9a92e;
+        }
+
+        .stat span {
+            color: #aeb9c8;
+
+            font-size: 11px;
+
+            text-transform: uppercase;
+
+            letter-spacing: 1px;
+        }
+
+
+        /* =========================================
+           ABOUT
+        ========================================= */
+
+        .about {
+            padding: 120px 0;
+
+            background: #07111f;
+        }
+
+        .about-grid {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 70px;
+
+            align-items: center;
+        }
+
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image img {
+            width: 100%;
+
+            height: 540px;
+
+            object-fit: cover;
+
+            border-radius: 3px;
+        }
+
+
+        .image-label {
+            position: absolute;
+
+            left: 25px;
+            bottom: 25px;
+
+            padding: 18px 22px;
+
+            background: #d9a92e;
+
+            color: #07111f;
+
+            font-weight: 900;
+
+            font-size: 14px;
+
+            text-transform: uppercase;
+        }
+
+
+        .section-label {
+            color: #d9a92e;
+
+            font-size: 12px;
+
+            font-weight: 800;
+
+            text-transform: uppercase;
+
+            letter-spacing: 2px;
+
+            margin-bottom: 15px;
+        }
+
+
+        .about-content h2,
+        .section-title {
+            font-family: "Barlow Condensed", sans-serif;
+
+            font-size: clamp(42px, 5vw, 65px);
+
+            line-height: 0.98;
+
+            text-transform: uppercase;
+        }
+
+
+        .about-content h2 {
+            margin-bottom: 24px;
+        }
+
+
+        .about-content p {
+            color: #aeb9c8;
+
+            font-size: 15px;
+
+            line-height: 1.9;
+
+            margin-bottom: 18px;
+        }
+
+
+        .feature-list {
+            margin-top: 28px;
+
+            display: grid;
+
+            gap: 15px;
+        }
+
+
+        .feature {
+            display: flex;
+
+            align-items: center;
+
+            gap: 13px;
+
+            color: #e7ecf2;
+
+            font-size: 14px;
+
+            font-weight: 600;
+        }
+
+        .feature i {
+            color: #d9a92e;
+        }
+
+
+        /* =========================================
+           SERVICES
+        ========================================= */
+
+        .services {
+            padding: 110px 0;
+
+            background: #0b1727;
+        }
+
+
+        .section-head {
+            max-width: 720px;
+
+            margin-bottom: 55px;
+        }
+
+
+        .section-head p {
+            color: #9eabbc;
+
+            margin-top: 18px;
+
+            font-size: 15px;
+
+            line-height: 1.8;
+        }
+
+
+        .service-grid {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 2px;
+
+            background: rgba(255,255,255,0.1);
+        }
+
+
+        .service {
+            min-height: 250px;
+
+            padding: 35px;
+
+            background: #0d1b2d;
+
+            transition: 0.3s;
+
+            position: relative;
+        }
+
+        .service:hover {
+            background: #12243a;
+        }
+
+
+        .service-number {
+            position: absolute;
+
+            top: 22px;
+            right: 25px;
+
+            color: rgba(255,255,255,0.12);
+
+            font-family: "Barlow Condensed", sans-serif;
+
+            font-size: 45px;
+
+            font-weight: 900;
+        }
+
+
+        .service i {
+            font-size: 30px;
+
+            color: #d9a92e;
+
+            margin-bottom: 30px;
+        }
+
+
+        .service h3 {
+            font-family: "Barlow Condensed", sans-serif;
+
+            font-size: 28px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 10px;
+        }
+
+
+        .service p {
+            color: #98a6b7;
+
+            font-size: 13px;
+
+            line-height: 1.7;
+        }
+
+
+        /* =========================================
+           WHY US
+        ========================================= */
+
+        .why {
+            padding: 110px 0;
+
+            background: #f3f5f7;
+
+            color: #0b1727;
+        }
+
+
+        .why .section-title {
+            color: #0b1727;
+        }
+
+
+        .why-grid {
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 18px;
+
+            margin-top: 55px;
+        }
+
+
+        .why-card {
+            padding: 32px 25px;
+
+            background: #ffffff;
+
+            border-bottom: 3px solid transparent;
+
+            transition: 0.3s;
+        }
+
+
+        .why-card:hover {
+            border-color: #d9a92e;
+
+            transform: translateY(-6px);
+        }
+
+
+        .why-card i {
+            color: #b78917;
+
+            font-size: 28px;
+
+            margin-bottom: 25px;
+        }
+
+
+        .why-card h3 {
+            font-size: 16px;
+
+            margin-bottom: 10px;
+        }
+
+
+        .why-card p {
+            color: #697587;
+
+            font-size: 13px;
+
+            line-height: 1.7;
+        }
+
+
+        /* =========================================
+           FINAL CTA
+        ========================================= */
+
+        .final-cta {
+            padding: 110px 0;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(4,10,18,0.96),
+                    rgba(4,10,18,0.75)
+                ),
+                url("images/contact.JPG")
+                center/cover;
+        }
+
+
+        .cta-box {
+            max-width: 900px;
+        }
+
+
+        .cta-box .section-title {
+            margin-bottom: 20px;
+        }
+
+
+        .cta-box p {
+            color: #bdc7d4;
+
+            max-width: 700px;
+
+            font-size: 16px;
+
+            line-height: 1.8;
+
+            margin-bottom: 30px;
+        }
+
+
+        /* =========================================
+           SIMPLE FOOTER
+        ========================================= */
+
+        footer {
+            padding: 55px 0 20px;
+
+            background: #040a12;
+        }
+
+
+        .simple-footer {
+            max-width: 650px;
+
+            margin: auto;
+
+            text-align: center;
+        }
+
+
+        .footer-logo {
+            display: flex;
+
+            justify-content: center;
+
+            margin-bottom: 20px;
+        }
+
+
+        .footer-logo img {
+            width: 160px;
+
+            height: auto;
+        }
+
+
+        .simple-footer p {
+            color: #8c99aa;
+
+            font-size: 13px;
+
+            line-height: 1.8;
+
+            margin-bottom: 25px;
+        }
+
+
+        .footer-bottom {
+            margin-top: 40px;
+
+            padding-top: 20px;
+
+            border-top: 1px solid rgba(255,255,255,0.08);
+
+            text-align: center;
+
+            color: #657285;
+
+            font-size: 11px;
+        }
+
+
+        /* =========================================
+           TABLET
+        ========================================= */
+
+        @media (max-width: 1000px) {
+
+            .nav-links {
+                gap: 20px;
+            }
+
+
+            .about-grid {
+                gap: 40px;
+            }
+
+
+            .service-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+
+            .why-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+
+        /* =========================================
+           MOBILE
+        ========================================= */
+
+        @media (max-width: 768px) {
+
+            /* NAVBAR */
+
+            .nav-inner {
+                height: 70px;
+            }
+
+
+            .logo img {
+                width: 135px;
+            }
+
+
+            .menu-btn {
+                display: block;
+            }
+
+
+            .nav-links {
+                display: none;
+
+                position: absolute;
+
+                top: 70px;
+                left: 0;
+
+                width: 100%;
+
+                padding: 12px 5%;
+
+                flex-direction: column;
+
+                align-items: stretch;
+
+                gap: 0;
+
+                background: #07111f;
+
+                border-top: 1px solid rgba(255,255,255,0.08);
+            }
+
+
+            .nav-links.active {
+                display: flex;
+            }
+
+
+            .nav-links li {
+                width: 100%;
+            }
+
+
+            .nav-links a {
+                display: block;
+
+                padding: 14px 0;
+
+                border-bottom: 1px solid rgba(255,255,255,0.06);
+            }
+
+
+            .nav-btn {
+                text-align: center;
+
+                margin: 10px 0;
+            }
+
+
+            /* HERO */
+
+            .hero {
+                min-height: 760px;
+            }
+
+
+            .hero h1 {
+                font-size: 62px;
+            }
+
+
+            .hero p {
+                font-size: 15px;
+            }
+
+
+            /* STATS */
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+
+            .stat {
+                border-bottom: 1px solid rgba(255,255,255,0.08);
+            }
+
+
+            /* ABOUT */
+
+            .about {
+                padding: 80px 0;
+            }
+
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+
+            .about-image img {
+                height: 400px;
+            }
+
+
+            /* SERVICES */
+
+            .services {
+                padding: 80px 0;
+            }
+
+
+            .service-grid {
+                grid-template-columns: 1fr;
+            }
+
+
+            /* WHY */
+
+            .why {
+                padding: 80px 0;
+            }
+
+
+            .why-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+
+            /* CTA */
+
+            .final-cta {
+                padding: 80px 0;
+            }
+
+        }
+
+
+        /* =========================================
+           SMALL MOBILE
+        ========================================= */
+
+        @media (max-width: 500px) {
+
+            .container {
+                width: 90%;
+            }
+
+
+            .logo img {
+                width: 120px;
+            }
+
+
+            .hero {
+                min-height: 720px;
+            }
+
+
+            .hero h1 {
+                font-size: 51px;
+            }
+
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+
+            .btn {
+                width: 100%;
+            }
+
+
+            .stats-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+
+            .stat {
+                padding: 22px 10px;
+            }
+
+
+            .stat strong {
+                font-size: 27px;
+            }
+
+
+            .stat span {
+                font-size: 9px;
+            }
+
+
+            .about-image img {
+                height: 320px;
+            }
+
+
+            .why-grid {
+                grid-template-columns: 1fr;
+            }
+
+
+            .footer-logo img {
+                width: 140px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         NAVBAR
+    ========================================= -->
+
+    <header class="navbar">
+
+        <div class="container nav-inner">
+
+            <!-- LOGO -->
+            <a href="#home" class="logo">
+
+                <!-- Change logo.png to your actual logo file -->
+                <img
+                    src="images/sndf.png"
+                    alt="SNDF Mumbai Security Logo"
+                >
+
+            </a>
+
+
+            <!-- MOBILE MENU -->
+            <button
+                class="menu-btn"
+                id="menuBtn"
+                aria-label="Open Menu"
+            >
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+
+            <!-- NAVIGATION -->
+
+            <ul
+                class="nav-links"
+                id="navLinks"
+            >
+
+                <li>
+                    <a href="#home">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#about">
+                        About
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#services">
+                        Services
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#why">
+                        Why Us
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contact">
+                        Contact
+                    </a>
+                </li>
+
+                <!-- ONLY THIS CLICK REDIRECTS -->
+                <li>
+
+                    <a
+                        href="https://www.sndfndf.com/branches/mumbai"
+                        class="nav-btn"
+                    >
+                        More Info
+                        
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================================
+         HERO
+    ========================================= -->
+
+    <section
+        class="hero"
+        id="home"
+    >
+
+        <div class="container">
+
+            <div class="hero-content">
+
+                <div class="hero-small">
+                    Professional Security Services
+                </div>
+
+
+                <h1>
+
+                    SECURITY
+                    <br>
+
+                    THAT
+                    <span>STANDS</span>
+
+                    <br>
+
+                    GUARD.
+
+                </h1>
+
+
+                <p>
+
+                    Professional security solutions for
+                    residential societies, corporate offices,
+                    commercial properties and industrial
+                    premises across Mumbai.
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <!-- ONLY BUTTON CLICK REDIRECTS -->
+
+                    <a
+                        href="https://www.sndfndf.com/branches/mumbai"
+                        class="btn btn-gold"
+                    >
+
+                        For More Information
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                    <a
+                        href="#services"
+                        class="btn btn-outline"
+                    >
+
+                        Explore Services
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         STATS
+    ========================================= -->
+
+    <section class="stats">
+
+        <div class="container stats-grid">
+
+
+            <div class="stat">
+
+                <strong>
+                    24×7
+                </strong>
+
+                <span>
+                    Security Support
+                </span>
+
+            </div>
+
+
+            <div class="stat">
+
+                <strong>
+                    01
+                </strong>
+
+                <span>
+                    Trusted Security Partner
+                </span>
+
+            </div>
+
+
+            <div class="stat">
+
+                <strong>
+                    100%
+                </strong>
+
+                <span>
+                    Professional Service
+                </span>
+
+            </div>
+
+
+            <div class="stat">
+
+                <strong>
+                    MUM
+                </strong>
+
+                <span>
+                    Mumbai Security Services
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         ABOUT
+    ========================================= -->
+
+    <section
+        class="about"
+        id="about"
+    >
+
+        <div class="container about-grid">
+
+
+            <div class="about-image">
+
+                <img
+                    src="images/about.webp"
+                    alt="Professional Security Guard"
+                >
+
+
+                <div class="image-label">
+
+                    Mumbai Security
+
+                </div>
+
+            </div>
+
+
+
+            <div class="about-content">
+
+
+                <div class="section-label">
+
+                    About NDF Mumbai Security
+
+                </div>
+
+
+                <h2>
+
+                    Protecting People.
+                    <br>
+                    Protecting Property.
+
+                </h2>
+
+
+                <p>
+
+                    NDF Mumbai Security provides professional
+                    security solutions designed to meet the
+                    needs of residential, corporate, commercial
+                    and industrial premises.
+
+                </p>
+
+
+                <p>
+
+                    Our approach focuses on disciplined security
+                    personnel, professional supervision and
+                    dependable protection.
+
+                </p>
+
+
+                <div class="feature-list">
+
+
+                    <div class="feature">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        Professional Security Personnel
+
+                    </div>
+
+
+                    <div class="feature">
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                        Reliable Security Solutions
+
+                    </div>
+
+
+                    <div class="feature">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                        24×7 Security Support
+
+                    </div>
+
+
+                    <div class="feature">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Mumbai-Focused Security Services
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         SERVICES
+    ========================================= -->
+
+    <section
+        class="services"
+        id="services"
+    >
+
+        <div class="container">
+
+
+            <div class="section-head">
+
+
+                <div class="section-label">
+
+                    Our Services
+
+                </div>
+
+
+                <h2 class="section-title">
+
+                    Complete Security
+                    <br>
+                    Solutions.
+
+                </h2>
+
+
+                <p>
+
+                    Security services designed to provide
+                    dependable protection across different
+                    types of properties and environments.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="service-grid">
+
+
+                <!-- SERVICE 01 -->
+
+                <div class="service">
+
+                    <span class="service-number">
+                        01
+                    </span>
+
+
+                    <i class="fa-solid fa-user-shield"></i>
+
+
+                    <h3>
+                        Security Guard Services
+                    </h3>
+
+
+                    <p>
+
+                        Professional security personnel for
+                        access control, premises protection
+                        and general security requirements.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- SERVICE 02 -->
+
+                <div class="service">
+
+                    <span class="service-number">
+                        02
+                    </span>
+
+
+                    <i class="fa-solid fa-building"></i>
+
+
+                    <h3>
+                        Corporate Security
+                    </h3>
+
+
+                    <p>
+
+                        Security solutions for offices,
+                        corporate buildings and commercial
+                        establishments.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- SERVICE 03 -->
+
+                <div class="service">
+
+                    <span class="service-number">
+                        03
+                    </span>
+
+
+                    <i class="fa-solid fa-house"></i>
+
+
+                    <h3>
+                        Residential Security
+                    </h3>
+
+
+                    <p>
+
+                        Professional security support for
+                        residential societies, apartments
+                        and gated communities.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- SERVICE 04 -->
+
+                <div class="service">
+
+                    <span class="service-number">
+                        04
+                    </span>
+
+
+                    <i class="fa-solid fa-industry"></i>
+
+
+                    <h3>
+                        Industrial Security
+                    </h3>
+
+
+                    <p>
+
+                        Security personnel and protection
+                        solutions for industrial locations,
+                        factories and warehouses.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- SERVICE 05 -->
+
+                <div class="service">
+
+                    <span class="service-number">
+                        05
+                    </span>
+
+
+                    <i class="fa-solid fa-camera"></i>
+
+
+                    <h3>
+                        CCTV Surveillance
+                    </h3>
+
+
+                    <p>
+
+                        Surveillance-focused solutions to
+                        strengthen monitoring and overall
+                        premises security.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- SERVICE 06 -->
+
+                <div class="service">
+
+                    <span class="service-number">
+                        06
+                    </span>
+
+
+                    <i class="fa-solid fa-calendar-check"></i>
+
+
+                    <h3>
+                        Event Security
+                    </h3>
+
+
+                    <p>
+
+                        Professional security arrangements
+                        for events, functions and special
+                        occasions.
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         WHY CHOOSE US
+    ========================================= -->
+
+    <section
+        class="why"
+        id="why"
+    >
+
+        <div class="container">
+
+
+            <div class="section-head">
+
+
+                <div class="section-label">
+
+                    Why Choose Us
+
+                </div>
+
+
+                <h2 class="section-title">
+
+                    Security Built
+                    <br>
+                    Around Trust.
+
+                </h2>
+
+
+            </div>
+
+
+
+            <div class="why-grid">
+
+
+                <div class="why-card">
+
+                    <i class="fa-solid fa-user-check"></i>
+
+
+                    <h3>
+
+                        Professional Personnel
+
+                    </h3>
+
+
+                    <p>
+
+                        Trained and professional security
+                        personnel for dependable protection.
+
+                    </p>
+
+                </div>
+
+
+
+                <div class="why-card">
+
+                    <i class="fa-solid fa-clock"></i>
+
+
+                    <h3>
+
+                        24×7 Support
+
+                    </h3>
+
+
+                    <p>
+
+                        Security support designed for
+                        continuous protection requirements.
+
+                    </p>
+
+                </div>
+
+
+
+                <div class="why-card">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+
+                    <h3>
+
+                        Reliable Protection
+
+                    </h3>
+
+
+                    <p>
+
+                        Structured security solutions focused
+                        on people and property protection.
+
+                    </p>
+
+                </div>
+
+
+
+                <div class="why-card">
+
+                    <i class="fa-solid fa-city"></i>
+
+
+                    <h3>
+
+                        Mumbai Focused
+
+                    </h3>
+
+
+                    <p>
+
+                        Security solutions designed for the
+                        requirements of Mumbai properties
+                        and businesses.
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         FINAL CTA
+    ========================================= -->
+
+    <section
+        class="final-cta"
+        id="contact"
+    >
+
+        <div class="container">
+
+
+            <div class="cta-box">
+
+
+                <div class="section-label">
+
+                    NDF Mumbai Security
+
+                </div>
+
+
+                <h2 class="section-title">
+
+                    Looking For
+                    <br>
+                    Professional Security?
+
+                </h2>
+
+
+                <p>
+
+                    Explore our Mumbai branch and learn more
+                    about our professional security services
+                    and solutions.
+
+                </p>
+
+
+                <!-- ONLY REDIRECT BUTTON -->
+
+                <a
+                    href="https://www.sndfndf.com/branches/mumbai"
+                    class="btn btn-gold"
+                >
+
+                    For More Info visit website 
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         SIMPLE FOOTER
+    ========================================= -->
+
+    <footer>
+
+       
+
+
+
+            <div class="footer-bottom">
+
+                © 2026 SNDF Support Services Pvt.Ltd.
+                All Rights Reserved.
+
+            </div>
+
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================= -->
+
+    <script>
+
+        const menuBtn =
+            document.getElementById("menuBtn");
+
+        const navLinks =
+            document.getElementById("navLinks");
+
+
+        /* MOBILE MENU */
+
+        menuBtn.addEventListener("click", function () {
+
+            navLinks.classList.toggle("active");
+
+
+            const icon =
+                menuBtn.querySelector("i");
+
+
+            if (
+                navLinks.classList.contains("active")
+            ) {
+
+                icon.classList.remove(
+                    "fa-bars"
+                );
+
+                icon.classList.add(
+                    "fa-xmark"
+                );
+
+            } else {
+
+                icon.classList.remove(
+                    "fa-xmark"
+                );
+
+                icon.classList.add(
+                    "fa-bars"
+                );
+
+            }
+
+        });
+
+
+        /* CLOSE MOBILE MENU AFTER CLICK */
+
+        document
+            .querySelectorAll(".nav-links a")
+            .forEach(function (link) {
+
+                link.addEventListener(
+                    "click",
+                    function () {
+
+                        navLinks.classList.remove(
+                            "active"
+                        );
+
+
+                        const icon =
+                            menuBtn.querySelector("i");
+
+
+                        icon.classList.remove(
+                            "fa-xmark"
+                        );
+
+                        icon.classList.add(
+                            "fa-bars"
+                        );
+
+                    }
+                );
+
+            });
+
+    </script>
+
+
+</body>
+</html>
